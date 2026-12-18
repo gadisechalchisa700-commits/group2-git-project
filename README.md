@@ -96,3 +96,4 @@ Project: Distributed Version Control Using Git and GitHub
 
 Git and GitHub support organized software development by tracking code changes, maintaining project history, and enabling team collaboration.
 
+We are practicing Git fetch and pull.
